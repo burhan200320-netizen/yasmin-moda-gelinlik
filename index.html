@@ -8,14 +8,14 @@
 <link rel="canonical" href="https://yasmin.moda/">
 <meta name="robots" content="index, follow">
 
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
-<link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
-<link rel="icon" type="image/png" sizes="192x192" href="images/android-chrome-192x192.png">
-<link rel="icon" type="image/png" sizes="512x512" href="images/android-chrome-512x512.png">
-<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
-<link rel="manifest" href="site.webmanifest">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/images/android-chrome-192x192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/images/android-chrome-512x512.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#FBF3E6">
 
 <meta property="og:type" content="website">
@@ -87,12 +87,10 @@
   <nav aria-label="Ana menü">
     <ul class="nav-links" id="navLinks">
       <li><a href="/">Ana Sayfa</a></li>
-      <li><a href="/hikayemiz">Hikayemiz</a></li>
-      <li><a href="/koleksiyon">Koleksiyon</a></li>
-      <li><a href="/randevu">Randevu</a></li>
+      <li><a href="/koleksiyon">Koleksiyonlar</a></li>
+      <li><a href="/randevu">Randevu Al</a></li>
     </ul>
   </nav>
-  <a href="/randevu" class="btn btn-ghost header-cta">Randevu Al</a>
   <button class="menu-toggle" id="menuToggle" aria-label="Menüyü aç" aria-expanded="false" aria-controls="navLinks">
     <span></span><span></span><span></span>
   </button>
@@ -103,16 +101,14 @@
   <!-- ============ HERO ============ -->
   <section class="hero" id="hero">
     <div class="media-frame media-frame--dark">
-      <video class="hero-video" poster="images/hero-poster.jpg" autoplay muted loop playsinline preload="auto" data-autoplay aria-label="Yasmin Moda atölyesinde el işi gelinlik defilesi">
-        <source src="videos/anasayfaa.mp4" type="video/mp4">
+      <img class="hero-media hero-media--desktop" src="images/hero-desktop.jpg" alt="Yasmin Moda 2026 koleksiyonu" loading="eager" decoding="async">
+      <video class="hero-media hero-media--mobile" poster="images/hero-poster.jpg" autoplay muted loop playsinline preload="auto" data-autoplay aria-label="Yasmin Moda 2026 koleksiyonu tanıtım videosu">
+        <source src="videos/laila-brides-hero.mov" type="video/quicktime">
+        <source src="videos/laila-brides-hero.mov" type="video/mp4">
       </video>
       <span class="placeholder-label" aria-hidden="true"></span>
     </div>
     <div class="hero-content wrap">
-      <div class="hero-kicker">
-        <span class="hero-kicker-line" aria-hidden="true"></span>
-        <span class="eyebrow">Denizli Atölyemizden İlmek İlmek İşlenen Duygular</span>
-      </div>
       <h1>Hayalinizdeki Gelinlik,<br>Kusursuz Dokunuş</h1>
       <p>En özel gününüz için tamamen size özel tasarlanan, el emeği gelinlik koleksiyonumuzla tanışın.</p>
       <a href="/koleksiyon" class="btn btn-ghost">Koleksiyonu Keşfet</a>
@@ -160,25 +156,6 @@
     </div>
   </section>
 
-  <!-- ============ GEÇİŞ: HİKAYEMİZ ============ -->
-  <section class="transition-panel">
-    <div class="media-frame media-frame--dark">
-      <!-- Beklenen görsel: images/hikaye-teaser.jpg -->
-      <img src="images/hikaye-teaser.jpg" alt="Yasmin Moda atölyesinde el işi detay" loading="lazy" decoding="async" onerror="this.classList.add('media-error')">
-      <span class="placeholder-label" aria-hidden="true"></span>
-    </div>
-    <div class="panel-content">
-      <div class="panel-inner reveal">
-        <span class="eyebrow">Zanaat &amp; Atölye</span>
-        <h2>On Yıllık Bir Sadakatin İzinde</h2>
-        <p>Denizli'deki atölyemizde, her gelinlik el emeğiyle, sabırla ve aile sıcaklığıyla hayat bulur.</p>
-        <a href="/hikayemiz" class="card-link">Hikayemizi Okuyun
-          <svg viewBox="0 0 20 12" fill="none"><path d="M1 6h17M12 1l6 5-6 5" stroke="currentColor" stroke-width="1.4"/></svg>
-        </a>
-      </div>
-    </div>
-  </section>
-
   <!-- ============ GEÇİŞ: RANDEVU ============ -->
   <section class="transition-panel flip">
     <div class="media-frame media-frame--dark">
@@ -215,12 +192,12 @@
     <div class="footer-top">
       <div class="footer-logo">
         <img class="footer-logo-img" src="images/logo.png" alt="Yasmin Moda Gelinlik" width="950" height="469">
+        <p class="footer-tagline">Yasmin Moda Gelinlik — Denizli'de kişiye özel gelinlik, nişanlık ve özel tasarım atölyesi.</p>
       </div>
       <div class="footer-links">
         <div class="footer-col">
           <h4>Keşfet</h4>
           <a href="/">Ana Sayfa</a>
-          <a href="/hikayemiz">Hikayemiz</a>
           <a href="/koleksiyon">Koleksiyon</a>
           <a href="/randevu">Randevu</a>
         </div>
