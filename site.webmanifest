@@ -1,7 +1,12 @@
 {
-  "name": "Yasmin Moda | Haute Couture & Bridal",
+  "name": "Yasmin Moda Gelinlik",
   "short_name": "Yasmin Moda",
   "icons": [
+    {
+      "src": "/images/favicon-16.png",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
     {
       "src": "/images/favicon-32.png",
       "sizes": "32x32",
@@ -10,6 +15,16 @@
     {
       "src": "/images/apple-touch-icon.png",
       "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/android-chrome-512x512.png",
+      "sizes": "512x512",
       "type": "image/png"
     }
   ],
