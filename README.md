@@ -11,3 +11,4 @@ Yasmin Moda Gelinlik mağazasına ait resmi web sitesi ve dijital katalog projes
 * Gelinlik koleksiyonları ve ürün detay sayfaları
 * Randevu alma sistemi
 * İletişim ve mağaza bilgileri
+
