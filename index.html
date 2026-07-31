@@ -33,6 +33,10 @@
 <meta name="twitter:description" content="Denizli atölyesinden, el emeği gelinlik koleksiyonu. Yasmin Moda ile prova randevunuzu oluşturun.">
 <meta name="twitter:image" content="https://yasmin.moda/images/og-cover.jpg">
 
+<link rel="preload" href="/fonts/inter-400-600-normal-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cormorant-garamond-400-600-normal-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/images/hero-desktop.webp" as="image" media="(min-width:768px)">
+<link rel="preload" href="/images/hero-poster.webp" as="image" media="(max-width:767.98px)">
 <link rel="stylesheet" href="css/style.css">
 <script type="application/ld+json">
 {
@@ -52,6 +56,11 @@
     "addressRegion": "Denizli",
     "postalCode": "20160",
     "addressCountry": "TR"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 37.7603602,
+    "longitude": 29.1002802
   },
   "areaServed": {
     "@type": "City",
@@ -81,8 +90,8 @@
 
 <header class="site-header on-dark" id="siteHeader">
   <a class="logo" href="/" aria-label="Yasmin Moda anasayfa">
-    <img class="logo-img logo-img--ink" src="images/logo.png" alt="Yasmin Moda Gelinlik" width="950" height="469">
-    <img class="logo-img logo-img--light" src="images/logo-light.png" alt="Yasmin Moda Gelinlik" width="950" height="469">
+    <img class="logo-img logo-img--ink" src="images/logo.webp" alt="Yasmin Moda Gelinlik" width="950" height="469" loading="lazy" decoding="async">
+    <img class="logo-img logo-img--light" src="images/logo-light.webp" alt="Yasmin Moda Gelinlik" width="950" height="469" loading="lazy" decoding="async">
   </a>
   <nav aria-label="Ana menü">
     <ul class="nav-links" id="navLinks">
@@ -101,10 +110,9 @@
   <!-- ============ HERO ============ -->
   <section class="hero" id="hero">
     <div class="media-frame media-frame--dark">
-      <img class="hero-media hero-media--desktop" src="images/hero-desktop.jpg" alt="Yasmin Moda 2026 koleksiyonu" loading="eager" decoding="async">
-      <video class="hero-media hero-media--mobile" poster="images/hero-poster.jpg" autoplay muted loop playsinline preload="auto" data-autoplay aria-label="Yasmin Moda 2026 koleksiyonu tanıtım videosu">
-        <source src="videos/laila-brides-hero.mov" type="video/quicktime">
-        <source src="videos/laila-brides-hero.mov" type="video/mp4">
+      <img class="hero-media hero-media--desktop" src="images/hero-desktop.webp" width="1600" height="2400" alt="Yasmin Moda 2026 koleksiyonu" loading="eager" decoding="async">
+      <video class="hero-media hero-media--mobile" poster="images/hero-poster.webp" autoplay muted loop playsinline preload="auto" data-autoplay aria-label="Yasmin Moda 2026 koleksiyonu tanıtım videosu">
+        <source src="videos/laila-brides-hero.mp4" type="video/mp4">
       </video>
       <span class="placeholder-label" aria-hidden="true"></span>
     </div>
@@ -123,27 +131,27 @@
         <span class="eyebrow">Yeni Koleksiyon</span>
         <h2>Yasmin Moda 2026</h2>
         <hr class="hr-gold">
-        <p class="lede" style="margin:0 auto;">On yedi sınırlı sayıda silüetten, sezonun en çok konuşulan üç modeli.</p>
+        <p class="lede" style="margin:0 auto;">Sınırlı sayıda silüetten, sezonun en çok konuşulan üç modeli.</p>
       </div>
 
       <div class="shop-grid">
         <a class="product-card reveal reveal-1" href="/urun-saten-pelerin">
           <div class="media-frame">
-            <img src="images/koleksiyon/look-2-01.jpg" alt="Saten Pelerin — koltukta oturuş kadrajı" loading="lazy" decoding="async" onerror="this.classList.add('media-error')">
+            <img src="images/koleksiyon/look-2-01.webp" width="1267" height="1900" alt="Saten Pelerin — koltukta oturuş kadrajı" loading="lazy" decoding="async" onerror="this.classList.add('media-error')">
             <span class="placeholder-label" aria-hidden="true"></span>
           </div>
           <h3>Saten Pelerin</h3>
         </a>
         <a class="product-card reveal reveal-2" href="/urun-inci-zarafeti">
           <div class="media-frame">
-            <img src="images/koleksiyon/look-5-01.jpg" alt="İnci Zarafeti — duvak ve tam boy silüet" loading="lazy" decoding="async" onerror="this.classList.add('media-error')">
+            <img src="images/koleksiyon/look-5-01.webp" width="1267" height="1900" alt="İnci Zarafeti — duvak ve tam boy silüet" loading="lazy" decoding="async" onerror="this.classList.add('media-error')">
             <span class="placeholder-label" aria-hidden="true"></span>
           </div>
           <h3>İnci Zarafeti</h3>
         </a>
         <a class="product-card reveal reveal-3" href="/urun-volan-sonat">
           <div class="media-frame">
-            <img src="images/koleksiyon/look-7-01.jpg" alt="Volan Sonat — volanlı etek, akşam ışığında tam boy" loading="lazy" decoding="async" onerror="this.classList.add('media-error')">
+            <img src="images/koleksiyon/look-7-01.webp" width="1267" height="1900" alt="Volan Sonat — volanlı etek, akşam ışığında tam boy" loading="lazy" decoding="async" onerror="this.classList.add('media-error')">
             <span class="placeholder-label" aria-hidden="true"></span>
           </div>
           <h3>Volan Sonat</h3>
@@ -159,8 +167,8 @@
   <!-- ============ GEÇİŞ: RANDEVU ============ -->
   <section class="transition-panel flip">
     <div class="media-frame media-frame--dark">
-      <!-- Beklenen görsel: images/randevu-teaser.jpg -->
-      <img src="images/randevu-teaser.jpg" alt="Yasmin Moda atölyesinde prova anı" loading="lazy" decoding="async" onerror="this.classList.add('media-error')">
+      <!-- Beklenen görsel: images/randevu-teaser.webp -->
+      <img src="images/randevu-teaser.webp" width="1600" height="2400" alt="Yasmin Moda atölyesinde prova anı" loading="lazy" decoding="async" onerror="this.classList.add('media-error')">
       <span class="placeholder-label" aria-hidden="true"></span>
     </div>
     <div class="panel-content">
@@ -191,7 +199,7 @@
   <div class="wrap">
     <div class="footer-top">
       <div class="footer-logo">
-        <img class="footer-logo-img" src="images/logo.png" alt="Yasmin Moda Gelinlik" width="950" height="469">
+        <img class="footer-logo-img" src="images/logo.webp" alt="Yasmin Moda Gelinlik" width="950" height="469" loading="lazy" decoding="async">
         <p class="footer-tagline">Yasmin Moda Gelinlik — Denizli'de kişiye özel gelinlik, nişanlık ve özel tasarım atölyesi.</p>
       </div>
       <div class="footer-links">
