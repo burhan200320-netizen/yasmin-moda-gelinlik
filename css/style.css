@@ -324,6 +324,15 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .kare:hover .kare-caption,
 .kare-link:focus-visible .kare-caption{opacity:1;transform:translateY(0);}
 
+/* ---------- GOOGLE YORUMLARI (index.html) ---------- */
+.reviews{background:var(--bg);}
+.review-grid{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(20px,3vw,32px);max-width:960px;margin:0 auto;}
+.review-card{display:flex;flex-direction:column;gap:18px;background:var(--card-bg);border:1px solid var(--line);box-shadow:var(--shadow);padding:clamp(28px,4vw,44px);}
+.review-stars{color:var(--gold);font-size:0.95rem;letter-spacing:0.2em;}
+.review-quote{flex:1;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:clamp(1.15rem,1.8vw,1.35rem);line-height:1.5;color:var(--ink);}
+.review-author{font-family:'Inter',sans-serif;font-weight:600;font-size:0.78rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink);}
+.review-author span{display:block;margin-top:4px;font-weight:400;letter-spacing:0.08em;text-transform:none;color:var(--ink-soft);}
+
 .coll-cta{background:var(--bg-alt);text-align:center;}
 .coll-cta .wrap{max-width:600px;}
 
